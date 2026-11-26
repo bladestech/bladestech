@@ -33,6 +33,7 @@ station forecasts, screens and a HUD, and a guided tutorial, all in the
 
 | Project | What it is |
 | --- | --- |
+| [Raisin](https://github.com/bladestech/Raisin) | A tiny Razer Synapse replacement for Windows: DPI, polling rate, battery and power modes for 118 Razer mice, from a 2 MB tray app |
 | [MCcomm](https://github.com/bladestech/MCcomm) | Cell towers, carriers, phones, plans and mobile data for Paper and Purpur |
 | [LapisServe](https://github.com/bladestech/LapisServe) | Host Minecraft servers on an Android phone, with a Material 3 Expressive UI |
 | [SUPERpercept Chess](https://github.com/bladestech/SUPERpercept-Chess) | A chess engine that teaches itself by watching Stockfish play |
@@ -61,6 +62,7 @@ station forecasts, screens and a HUD, and a guided tutorial, all in the
 ![Paper](https://img.shields.io/badge/Paper%20%26%20Purpur-0e7c86?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-0e7c86?style=for-the-badge&logo=android&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-0e7c86?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-0e7c86?style=for-the-badge&logo=rust&logoColor=white)
 ![Batch](https://img.shields.io/badge/Batch-0e7c86?style=for-the-badge)
 ![HTML](https://img.shields.io/badge/HTML-0e7c86?style=for-the-badge&logo=html5&logoColor=white)
 ![Claude](https://img.shields.io/badge/Built%20with%20Claude-f69500?style=for-the-badge&logo=claude&logoColor=white)
