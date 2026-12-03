@@ -7,6 +7,8 @@
 [![EZvac](https://img.shields.io/badge/EZvac-the%20big%20one-0e7c86?style=for-the-badge&labelColor=1f2328)](https://github.com/EZvac-Plugin/EZvac)
 [![Website](https://img.shields.io/badge/EZvac%20website-f69500?style=for-the-badge)](https://ezvac-plugin.github.io/EZvac/)
 [![Modrinth](https://img.shields.io/badge/Modrinth-EZvac-0e7c86?style=for-the-badge&logo=modrinth&labelColor=1f2328)](https://modrinth.com/plugin/ezvac-plugin)
+[![VibeMAP](https://img.shields.io/badge/VibeMAP-live%20web%20map-1c8c32?style=for-the-badge&labelColor=1f2328)](https://github.com/bladestech/VibeMAP)
+[![VibeMAP Website](https://img.shields.io/badge/VibeMAP%20website-2ea043?style=for-the-badge)](https://bladestech.github.io/VibeMAP/)
 
 </div>
 
@@ -28,6 +30,18 @@ station forecasts, screens and a HUD, and a guided tutorial, all in the
 | [EZclimates](https://github.com/EZvac-Plugin/EZclimates) | Seasons you can see and feel: snow, turning leaves, planned weather, body temperature, food that spoils |
 | [EZdebug+](https://github.com/EZvac-Plugin/EZdebugPlus) | See every EZvac system at work, through walls |
 | [MapPeek](https://github.com/EZvac-Plugin/MapPeek) | EZvac's weather, wind and air quality on squaremap and BlueMap |
+
+## 🗺️ VibeMAP
+
+**[VibeMAP](https://github.com/bladestech/VibeMAP)** is a fast, live web map for Paper and Purpur
+servers: a small Java plugin feeds a native Rust daemon that renders straight from region files,
+with texture-realistic colours, a 3D terrain view, live players, an admin editor, a plugin API,
+a flat-carbon Lite theme and a slim `?embed` mode for websites.
+
+| Project | What it is |
+| --- | --- |
+| [VibeMAP](https://github.com/bladestech/VibeMAP) | Fast, live 2D & 3D web map for Minecraft servers ([website & live demo](https://bladestech.github.io/VibeMAP/)) |
+| [VibeMAP-SMbridge](https://github.com/bladestech/VibeMAP-SMbridge) | Experimental `squaremap-api` compatibility bridge for running squaremap plugins on VibeMAP |
 
 ## 🛠️ Other projects
 
@@ -65,4 +79,5 @@ station forecasts, screens and a HUD, and a guided tutorial, all in the
 ![Rust](https://img.shields.io/badge/Rust-0e7c86?style=for-the-badge&logo=rust&logoColor=white)
 ![Batch](https://img.shields.io/badge/Batch-0e7c86?style=for-the-badge)
 ![HTML](https://img.shields.io/badge/HTML-0e7c86?style=for-the-badge&logo=html5&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0e7c86?style=for-the-badge&logo=typescript&logoColor=white)
 ![Claude](https://img.shields.io/badge/Built%20with%20Claude-f69500?style=for-the-badge&logo=claude&logoColor=white)
